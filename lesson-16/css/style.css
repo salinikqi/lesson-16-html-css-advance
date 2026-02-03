@@ -1,0 +1,65 @@
+.gallery{
+    margin: 5px;
+    border: 1px solid #ccc;
+    float: left;
+    width: 180px;
+}
+.gallery:hover{
+    border: 2px solid #777;
+}
+.gallery img{
+    width: 100%;
+    height: auto;
+}
+.desc{
+    padding: 15px;
+    text-align: center;
+}
+.sprite{
+    background: url(../images/image.jpg) no-repeat;
+}
+
+.a{
+    width: 500px;
+    height: 500px;
+    display: inline-block;
+    background-position: -0px 0px;
+}
+.b{
+    width: 500px;
+    height: 500px;
+    display: inline-block;
+    background-position: -500px 0px;
+}
+.c{
+    width: 500px;
+    height: 500px;
+    display: inline-block;
+    background-position: 0px -500px;
+}
+.d{
+    width: 500px;
+    height: 500px;
+    display: inline-block;
+    background-position: -500px -500px;
+}
+
+a[href="https://shkolladigjitale.com/"]{
+    color: blue;
+}
+
+p[class*="ds"]{
+    background-color: blue;
+    color: white;
+    padding: 20px;
+}
+
+div[id~="ds"]{
+    background: green;
+    color: white;
+    padding: 20px;
+}
+
+img[title^="blue"]{
+    border: 2px solid blue;
+}
